@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="nocturnal">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ANIMOFOLIO — Explore. Discover. Understand the Wild. | 3D Indian Wildlife Encyclopedia</title>
+  <meta name="description" content="ANIMOFOLIO is a premium interactive 3D wildlife encyclopedia and scientific research platform dedicated to the biodiversity of India, in English and Tamil." />
+  <meta name="keywords" content="Indian wildlife, 3D encyclopedia, biodiversity, IUCN, Bengal tiger, Tamil wildlife, Three.js, zoology, India fauna" />
+  <meta property="og:title" content="ANIMOFOLIO — 3D Indian Wildlife Encyclopedia" />
+  <meta property="og:description" content="Explore. Discover. Understand the Wild. Interactive 3D museum & scientific Indian fauna database." />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,600;0,6..72,700;1,6..72,500&family=Noto+Sans+Tamil:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%2308120e'/%3E%3Cpath d='M32 10L48 26L32 54L16 26Z' fill='none' stroke='%23d4a853' stroke-width='3'/%3E%3Ccircle cx='32' cy='27' r='6' fill='%232ec486'/%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="/src/styles/main.css" />
+</head>
+<body>
+  <!-- Cinematic Session Intro (1.50s, once per session, connected to Signature Tiger) -->
+  <div id="af-preloader" class="af-preloader" aria-hidden="true">
+      <div class="af-intro-tiger-bg">
+      <img src="./assets/signature-tiger.jpg" alt="" class="af-intro-tiger-img" />
+      <div class="af-intro-tiger-vignette"></div>
+    </div>
+    <div class="af-preloader-inner" style="position:relative;z-index:2;">
+      <div class="af-intro-eyes" aria-hidden="true">
+        <span class="af-tiger-eye"></span>
+        <span class="af-tiger-eye"></span>
+      </div>
+      <div class="af-intro-emblem-wrap">
+        <img src="./assets/animofolio-emblem.jpg" alt="ANIMOFOLIO 3D Tiger Emblem" class="af-intro-emblem-img" />
+      </div>
+      <div class="af-preloader-brand">ANIMOFOLIO</div>
+      <div class="af-preloader-sub">Explore. Discover. Understand the Wild.</div>
+      <div class="af-preloader-bar"><span id="af-preloader-fill"></span></div>
+      <button type="button" id="af-skip-intro" style="margin-top:8px;font-family:var(--font-mono);font-size:0.72rem;color:var(--text-muted);text-decoration:underline;cursor:pointer;">Skip</button>
+    </div>
+  </div>
+
+  <!-- Custom Cursor (Desktop Pointer Only) -->
+  <div id="af-cursor" class="af-cursor" aria-hidden="true">
+    <div class="af-cursor-dot"></div>
+    <div class="af-cursor-ring"></div>
+    <span class="af-cursor-label"></span>
+  </div>
+  <div id="af-cursor-spotlight" class="af-cursor-spotlight" aria-hidden="true"></div>
+
+  <!-- Scroll Progress Indicator -->
+  <div class="af-scroll-progress" aria-hidden="true">
+    <div id="af-scroll-progress-bar"></div>
+  </div>
+
+  <!-- Page Transition Curtains & Circular Reveal -->
+  <div id="af-transition-curtain" class="af-transition-curtain" aria-hidden="true">
+    <div class="af-curtain-panel"></div>
+    <div class="af-curtain-badge">ANIMOFOLIO</div>
+  </div>
+  <div id="af-circular-reveal" class="af-circular-reveal" aria-hidden="true"></div>
+
+  <!-- App Shell -->
+  <div id="af-app">
+    <header id="af-header" class="af-header" role="banner"></header>
+    <nav id="af-mobile-drawer" class="af-mobile-drawer" aria-label="Mobile Navigation" aria-hidden="true"></nav>
+    <main id="af-main" class="af-main" tabindex="-1"></main>
+    <footer id="af-footer" class="af-footer" role="contentinfo"></footer>
+  </div>
+
+  <!-- Toast & Modal Roots -->
+  <div id="af-toast-root" class="af-toast-root" aria-live="polite"></div>
+  <div id="af-modal-root" class="af-modal-root" aria-hidden="true"></div>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>

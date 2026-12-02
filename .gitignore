@@ -1,0 +1,28 @@
+# Dependencies & builds
+node_modules/
+frontend/node_modules/
+frontend/dist/
+.vite/
+
+# Environment & secrets (NEVER commit)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*service-account*.json
+*firebase-adminsdk*.json
+firebase-debug.log
+firestore-debug.log
+.firebase/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+backend/contact_submissions.jsonl
+
+# OS
+.DS_Store
+Thumbs.db
